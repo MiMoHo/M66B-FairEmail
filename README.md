@@ -193,8 +193,9 @@ Please see [here](https://m66b.github.io/FairEmail/) for a list of often asked q
 
 *Documentation*
 
-Contributions to this document and the frequently asked questions
-are preferred in the form of [pull requests](https://help.github.com/articles/creating-a-pull-request/).
+Since GitHub issues and GitHub pull requests are disabled,
+corrections and improvements of this document and of the frequently asked questions
+can be suggested via [this contact form](https://contact.faircode.eu/?product=fairemailsupport).
 
 *Translations*
 
@@ -206,8 +207,8 @@ are preferred in the form of [pull requests](https://help.github.com/articles/cr
 Building FairEmail from source code is straightforward with [Android Studio](http://developer.android.com/sdk/).
 It is expected that you can solve build problems yourself, so there is no support on building.
 
-Source code contributions are preferred in the form of [pull requests](https://help.github.com/articles/creating-a-pull-request/).
-Please [contact me](https://contact.faircode.eu/?product=other) first to tell me what your plans are.
+Since GitHub pull requests are disabled,
+please [contact me](https://contact.faircode.eu/?product=other) first to tell me what your plans are for source code contributions.
 
 Please note that by contributing you agree to the license below, including the copyright, without any additional terms or conditions.
 
