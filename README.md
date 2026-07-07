@@ -167,7 +167,7 @@ for more information.
 
 ## Compatibility
 
-FairEmail requires at least Android 5 Lollipop.
+FairEmail requires at least Android 6 Marshmallow.
 
 FairEmail is supported on smartphones and tablets only, and for example not on TVs and E Ink devices.
 
