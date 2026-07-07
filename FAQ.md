@@ -2283,7 +2283,7 @@ Note that battery optimizations need to be disabled in setup step 3 to reliably 
 Some providers send every two minutes something like '*Still here*' resulting in network traffic and your device to wake up and causing unnecessary extra battery usage.
 You can inspect the *Log* via the main navigation menu to check if your provider is doing this.
 If your provider is using [Dovecot](https://www.dovecot.org/) as IMAP server,
-you could ask your provider to change the [imap_idle_notify_interval](https://wiki.dovecot.org/Timeouts) setting to a higher value or better yet, to disable this.
+you could ask your provider to change the [imap_idle_notify_interval](https://doc.dovecot.org/2.3/admin_manual/timeouts/) setting to a higher value or better yet, to disable this.
 If your provider is not able or willing to change/disable this, you should consider switching to periodically instead of continuous synchronization.
 You can change this in the receive settings tab page.
 
@@ -2605,7 +2605,7 @@ Then use the three dot action button to execute the desired action.
 There are almost no providers offering the [JMAP](https://jmap.io/) protocol,
 so it is not worth a lot of effort to add support for this to FairEmail.
 
-Moreover, the only available [Java JMAP library](https://github.com/iNPUTmice/jmap) seems not to be maintained anymore.
+Moreover, the only available [Java JMAP library](https://codeberg.org/iNPUTmice/jmap) seems not to be maintained anymore.
 
 <br />
 
@@ -4112,7 +4112,7 @@ Please see these websites for lists of privacy oriented email providers with adv
 
 * [Restore privacy](https://restoreprivacy.com/secure-email/)
 * [Privacy Guides](https://www.privacyguides.org/en/email/)
-* [Privacy Tools](https://www.privacytools.io/providers/email/)
+* [Privacy Tools](https://www.privacytools.io/privacy-email)
 
 **Important**: Some providers, like ProtonMail and Tutanota, use proprietary email protocols, which make it impossible to use third party email apps.
 Please see [this FAQ](#faq129) for more information.
@@ -4514,7 +4514,7 @@ so you cannot use FairEmail or any other Android email client to access ProtonMa
 Unfortunately, Proton has no plans to add [a mail bridge for Android](https://github.com/ProtonMail/proton-bridge/issues/427).
 
 **Tutanota** uses a proprietary email protocol
-and [does not support IMAP](https://tutanota.com/faq/#imap),
+and [does not support IMAP](https://tuta.com/support),
 so you cannot use FairEmail or any other email client to access Tutanota.
 
 **Cyberfear** does not support IMAP, so you'll need to manually configure a POP3 account.
