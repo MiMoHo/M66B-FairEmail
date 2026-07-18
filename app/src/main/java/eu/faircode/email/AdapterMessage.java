@@ -9173,11 +9173,15 @@ public class AdapterMessage extends RecyclerView.Adapter<AdapterMessage.ViewHold
                 keyPosition.put(message.id, i);
                 positionKey.put(i, message.id);
 
+                Address[] efrom = (EntityFolder.DRAFTS.equals(message.folderType) ||
+                        EntityFolder.OUTBOX.equals(message.folderType)
+                        ? MessageHelper.getEditedFrom(message) : message.from);
+
                 if (threading) {
-                    message.senders = merge(message.from, message.senders);
+                    message.senders = merge(efrom, message.senders);
                     message.recipients = merge(message.to, message.recipients);
                 } else {
-                    message.senders = message.from;
+                    message.senders = efrom;
                     message.recipients = message.to;
                 }
 
