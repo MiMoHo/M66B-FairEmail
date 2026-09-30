@@ -858,6 +858,38 @@ public class MessageHelper {
         return new InternetAddress(email, name, StandardCharsets.UTF_8.name());
     }
 
+    static Address[] getEditedFrom(EntityMessage message) {
+        // For not-yet-sent messages (drafts/outbox) message.from is still the plain identity
+        // address and message.extra holds the edited local part; getFrom() only applies this
+        // when building the message to send. Mirror it here so the sender is shown as it will be sent.
+        try {
+            if (message.from == null || message.from.length == 0 || message.extra == null)
+                return message.from;
+
+            InternetAddress from = (InternetAddress) message.from[0];
+            String email = from.getAddress();
+            String name = from.getPersonal();
+            if (email == null)
+                return message.from;
+
+            if (message.extra.equals(UriHelper.getEmailUser(email)))
+                return message.from;
+
+            Pair<String, String> extra = getExtra(email, message.extra);
+            if (extra.first != null)
+                name = extra.first;
+            if (extra.second != null)
+                email = extra.second;
+
+            Address[] result = message.from.clone();
+            result[0] = new InternetAddress(email, name, StandardCharsets.UTF_8.name());
+            return result;
+        } catch (Throwable ex) {
+            Log.w(ex);
+            return message.from;
+        }
+    }
+
     static String limitReferences(String ref) {
         final int maxlen = MAX_HEADER_LENGTH - "References: ".length();
 
